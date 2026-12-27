@@ -32,7 +32,7 @@ static class Checks
     {
         var db = new GameDatabase();
         var infos = new List<ModInfo>();
-        foreach (var name in new[] { "UniformScrubber" })
+        foreach (var name in new[] { "UniformScrubber-Meitou" })
         {
             string file = Path.Combine(root, "Ports-experimentaux", name, name + ".mod");
             db.Apply(FcsReader.ReadFile(file), name + ".mod");
