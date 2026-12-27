@@ -14,5 +14,7 @@ The release manifest intentionally pins **exactly 0.53.0**. CPU fixture tests ag
 The mod folder and FCS filename for publication must be UniformScrubber-Meitou and UniformScrubber-Meitou.mod. No _*.info file is shipped; create a new Workshop item, never update the original author's item. To reproduce the new FCS header, use the GeneratePublicationFcs project with the GPL original binary data as input, output name UniformScrubber-Meitou.mod, and an independent credit-bearing description. It preserves the native data records and strips old editor merge metadata.
 
 ```powershell
-dotnet run --project Source/GeneratePublicationFcs/GeneratePublicationFcs.csproj -c Release "-p:GameDir=$meitou" -- 'path-to-original-GPL.mod' 'UniformScrubber-Meitou.mod' 'Independent Meitou port, original credited in NOTICE.md.'
+dotnet run --project Source/GeneratePublicationFcs/GeneratePublicationFcs.csproj -c Release "-p:GameDir=$meitou" -- 'path-to-original-GPL.mod' 'UniformScrubber-Meitou.mod' 'Workshop-description.txt'
 ```
+
+The publication header contains the complete description from Workshop-description.txt; do not edit the description in FCS. Native records and references are unchanged.
