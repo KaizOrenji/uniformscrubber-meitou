@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType></PropertyGroup>
+  <ItemGroup>
+    <Reference Update="Meitou.Core;Meitou.Data;Meitou.Simulation;MeitouClient;0Harmony"><Private>true</Private></Reference>
+    <Compile Include="../UniformScrubber/ScrubberMod.cs" Link="ScrubberMod.cs" />
+  </ItemGroup>
+</Project>

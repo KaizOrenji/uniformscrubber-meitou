@@ -1,0 +1,7 @@
+# Attribution and provenance
+
+Original: [RE_Kenshi] Uniform Scrubber - Faction Uniform Remover by Neobald the Third (SpaceWesus). Original Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3740148922. Original public source/distribution: https://github.com/SpaceWesus/Kenshi-Uniform-Scrubber (GNU GPL-3.0, https://github.com/SpaceWesus/Kenshi-Uniform-Scrubber/blob/main/LICENSE).
+
+Adapted by KaizOrenji for MeitouClient, with AI-assisted independent C# implementation of documented storage behaviour. Original `.mod` matches both the installed Workshop item and the GPL-covered repository's `UniformScrubber/UniformScrubber.mod` byte for byte, SHA-256 1EC94B61D03ABA6A77D5718A374F081AE221569CC716F11BFE045EC5757D100F. Licence included verbatim (SHA-256 605E9047A563C5C8396FFB18232AA4304EC56586AEE537C45064C6FB425E44AD). No original DLL, artwork or other third-party assets are distributed. Corresponding port C# source included; GNU GPL v3. Adaptation and packaging reviewed/updated 27 December 2026; original FCS data unchanged.
+
+Release assembly rebuilt without debug path records. SHA-256 3AD02CF5ACE66E36ABDAB46866D2F5E420A81452532E83733F3E6E1498460871. All 11 method signatures, IL bodies and exception regions match the prior tested binary; 11/11 CPU fixture checks passed with the exact distributable assembly loaded under 0.25.0 and same source logic. Full campaign and 0.53 runtime not validated. The optional construction research patch was tested separately but is not shipped with this core package.

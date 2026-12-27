@@ -1,0 +1,10 @@
+{
+  "id": "local.uniformscrubber.meitou",
+  "apiVersion": 2,
+  "version": "0.1.0",
+  "gameVersion": "=0.25.0",
+  "assemblies": [
+    "UniformScrubber.Meitou.dll"
+  ],
+  "entry": "KenshiPorts.UniformScrubber.ScrubberMod"
+}
