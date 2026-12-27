@@ -42,7 +42,7 @@ static class Checks
         Console.WriteLine($"Runtime loader: {typeof(ModHost).Assembly.Location}; version {runtimeVersion}");
         var host = ModHost.Load(new ModHostOptions(infos, db, new PopulationData { Db = db, Sites = [], Factions = [] }, () => null,
             GameVersion: new CodeModVersion(runtimeVersion.Major, runtimeVersion.Minor, runtimeVersion.Build)));
-        Check(host.Mods.Count == 1 && host.Notices.Count == 0, "Official Meitou 0.24.2 loader loads UniformScrubber");
+        Check(host.Mods.Count == 1 && host.Notices.Count == 0, "Official Meitou 0.53.0 loader loads UniformScrubber");
 
         Uniform();
         var patch = FcsReader.ReadFile(Path.Combine(root, "Options", "UniformScrubber - Construction Meitou", "UniformScrubber - Construction Meitou.mod"));

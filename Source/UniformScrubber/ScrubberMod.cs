@@ -28,7 +28,7 @@ public sealed class ScrubberMod : IMod, IUiExtension
             ? text.Field switch
             {
                 "name" => "Coffre de nettoyage des uniformes",
-                "description" => "Coffre pour v�tements et armures.",
+                "description" => "Coffre pour vêtements et armures.",
                 _ => null
             }
             : null);
