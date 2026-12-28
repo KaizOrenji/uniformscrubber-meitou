@@ -1,9 +1,11 @@
-# [Meitou] UniformScrubber 0.1.1 — Meitou 0.27.0
+# UniformScrubber-Meitou 0.1.1 - private beta review
 
-Unofficial standalone adaptation of [Uniform Scrubber](https://steamcommunity.com/sharedfiles/filedetails/?id=3740148922) by Neobald the Third (SpaceWesus), adapted by KaizOrenji with AI-assisted development. GPL-3.0; source and credits included. No RE_Kenshi or external mod required.
+Original credit: Uniform Scrubber by Neobald the Third (SpaceWesus), https://steamcommunity.com/sharedfiles/filedetails/?id=3740148922 ; GPL source https://github.com/SpaceWesus/Kenshi-Uniform-Scrubber.
+KaizOrenji - unofficial AI-assisted adaptation; no endorsement claimed.
 
-The dedicated 18x22 storage chest is unlocked through the vanilla default-start research. Place tagged armour inside to remove its faction-uniform flag, preserving colour, quality, quantity, armour level and stolen status. Nothing happens to unrelated storage or untagged items. Do not enable another edition simultaneously.
+GPL v3 source and verbatim license included. One licensed original native storage record and one independently authored additive research delta, no art or original DLL. Exact 0.1.1 approved native loader and 12/12 official 0.27.0 fixture checks, including additive native research and dedicated storage. Predecessor 0.1.0 game startup succeeded but chest locked; 0.1.1 construction in full game has not been tested.
 
-0.27.0 runtime only. In the previous isolated live test, the core-only variant loaded, but normal construction was blocked because the research delta was not shipped. Version 0.1.1 includes the formerly optional additive construction delta directly. The official 0.27.0 CPU harness, using actual vanilla FCS data, confirms the exact standalone mod loads, adds this chest alone to the 11 original unlocks, preserves all existing unlocks, resolves a native 18x22 machine definition, and passes 12/12 checks including item preservation and native save format. A fresh live construction and inventory interaction test remains pending.
-
-FR : coffre de nettoyage des uniformes accessible via le menu de construction après la recherche de départ vanilla. Déposez simplement les vêtements/armures portant un uniforme de faction; leur statut de déguisement est retiré, les autres attributs restent inchangés. Meitou 0.27.0 uniquement.
+Requires Kenshi and MeitouClient EXACTLY 0.27.0 (API 2). No original Workshop item or RE_Kenshi required. Do not enable original or older editions with this one. Back up saves; no claim of compatibility with 0.53/0.56 or any other version.
+This public Git branch contains source material only for review; it is NOT an installable package or Workshop release. The compiled DLL and FCS are deliberately excluded. Keep Workshop private until gameplay acceptance and duplicate check. Existing release branches remain separate. Earlier build/test sources retained from the base branch describe historical checks; this packaging review did not make a new build. Do not report errors to original author; send reports to this port's maintainer.
+DLL SHA256: 4D1BE1638612D64EC32BF260A8D0B1E9CF30D3839B8C576005D3EB563B29ECEC
+FCS SHA256: 3D16AE98FFDF477E684C6FD39E11EE981FC57E50FA3284FD01856BCEFE828F02
