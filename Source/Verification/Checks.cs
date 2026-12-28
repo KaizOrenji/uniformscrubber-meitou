@@ -28,9 +28,9 @@ static class Checks
         Console.WriteLine("PASS: " + message);
     }
 
-    public static void Run(string root)
+    public static void Run(string root,string vanillaData)
     {
-        var db = new GameDatabase();
+        var db = new GameDatabase(); foreach(var file in new[]{"gamedata.base","Newwworld.mod","rebirth.mod","Dialogue.mod"})db.Apply(FcsReader.ReadFile(Path.Combine(vanillaData,file)),file); var before=ResearchGate.Unlocked(db,[ResearchGate.DefaultStartId]).ToHashSet();
         var infos = new List<ModInfo>();
         foreach (var name in new[] { "UniformScrubber-Meitou" })
         {
@@ -44,16 +44,16 @@ static class Checks
             GameVersion: new CodeModVersion(runtimeVersion.Major, runtimeVersion.Minor, runtimeVersion.Build)));
         Check(host.Mods.Count == 1 && host.Notices.Count == 0, "Official Meitou 0.27.0 loader loads UniformScrubber");
 
-        Uniform();
-        var patch = FcsReader.ReadFile(Path.Combine(root, "Options", "UniformScrubber - Construction Meitou", "UniformScrubber - Construction Meitou.mod"));
-        db.Apply(patch, "UniformScrubber - Construction Meitou.mod");
-        Check(ResearchGate.Unlocked(db, [ResearchGate.DefaultStartId]).Contains(ScrubberSystem.StorageRecord),
-            "Optional construction patch unlocks the chest through completed default-start research");
-
+        var after=ResearchGate.Unlocked(db,[ResearchGate.DefaultStartId]).ToHashSet();
+        Check(before.IsSubsetOf(after)&&after.Count==before.Count+1&&after.Contains(ScrubberSystem.StorageRecord),"Integrated research delta unlocks only the dedicated chest and removes no vanilla construction");
+        var building=db.Find(ScrubberSystem.StorageRecord)?? throw new InvalidDataException("Missing dedicated chest");
+        var native=MachineData.From(db,building)?? throw new InvalidDataException("Missing machine");
+        Check(native.HasInventory&&native.StorageWidth==18&&native.StorageHeight==22,"Actual native building definition yields usable 18x22 storage");
+        Uniform(native);
         Console.WriteLine($"ALL {_passed} CHECKS PASSED; graphics and full saves were not exercised.");
     }
 
-    static void Uniform()
+    static void Uniform(MachineData native)
     {
         var armour = new ItemInstance { Record = "armour", Type = FcsRecordType.Armour, Uniform = "holy-nation", ColourId = "blue",
             Quality = 73, Quantity = 2, Level = 20, Section = "main", StolenFrom = 7 };
@@ -61,7 +61,7 @@ static class Checks
         var weapon = new ItemInstance { Record = "weapon", Type = FcsRecordType.Weapon, Uniform = "keep" };
         var grid = new Inventory();
         grid.Items.AddRange([armour, plain, weapon]);
-        var machine = new Machine { Site = "test", Data = new MachineData { Id = ScrubberSystem.StorageRecord, Name = "Uniform Scrubber Storage" }, Storage = grid };
+        var machine = new Machine { Site = "test", Data = native, Storage = grid };
         Check(ScrubberSystem.Scrub(machine) == 1 && armour.Uniform == "", "Only tagged armour is cleaned in the exact building ID");
         Check(armour.ColourId == "blue" && armour.Quality == 73 && armour.Quantity == 2 && armour.Level == 20,
             "Dye, quality, quantity and armour level are preserved");
@@ -92,5 +92,6 @@ static class Checks
         public PathResult FindPath(Vector3 from, Vector3 to) => new([from, to]);
     }
 }
+
 
 

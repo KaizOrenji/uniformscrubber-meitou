@@ -1,12 +1,4 @@
-[h1][Meitou] UniformScrubber[/h1]
-
-MeitouClient adaptation of Uniform Scrubber by Neobald the Third (SpaceWesus), adapted by KaizOrenji.
-[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3740148922]Original mod[/url] | [url=https://github.com/SpaceWesus/Kenshi-Uniform-Scrubber]Original GitHub[/url]
-
-Place faction armour in the dedicated scrubber chest to remove its uniform flag without changing colour, quality, quantity, level or stolen status. Use Shift+F12 to place the chest; the original optional research patch is separate.
-
-Requires MeitouClient 0.27.0 only, not RE_Kenshi. Enable one edition at a time. 11 CPU checks passed with official 0.27.0, including loader and save payload; full campaign and graphics testing remain pending. Unofficial AI-assisted beta port. Source and GPL v3 licence included.
-
-Source code: [url=https://github.com/KaizOrenji/uniformscrubber-meitou]GitHub[/url]
-
-Local version-specific verification candidate only; not a new Workshop release.
+[Meitou] UniformScrubber
+Original Uniform Scrubber by Neobald the Third (SpaceWesus): https://steamcommunity.com/sharedfiles/filedetails/?id=3740148922
+Adapted independently by KaizOrenji, source: https://github.com/KaizOrenji/uniformscrubber-meitou (GPL-3.0).
+Build the dedicated storage chest from the normal construction menu; tagged armour placed inside loses only its faction disguise flag. Meitou 0.27.0, standalone, no RE_Kenshi required. Beta: CPU tests and game startup checked, normal construction and inventory interaction await gameplay retest.

@@ -1,12 +1,7 @@
-# Attribution and provenance
-
-Original: [RE_Kenshi] Uniform Scrubber - Faction Uniform Remover by Neobald the Third (SpaceWesus). Original Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3740148922. Original public source/distribution: https://github.com/SpaceWesus/Kenshi-Uniform-Scrubber (GNU GPL-3.0, https://github.com/SpaceWesus/Kenshi-Uniform-Scrubber/blob/main/LICENSE).
-
-Adapted by KaizOrenji for MeitouClient, with AI-assisted independent C# implementation of documented storage behaviour. The archived original-reference `.mod` matches both the installed Workshop item and the GPL-covered repository's `UniformScrubber/UniformScrubber.mod` byte for byte, SHA-256 1EC94B61D03ABA6A77D5718A374F081AE221569CC716F11BFE045EC5757D100F. Licence included verbatim (SHA-256 605E9047A563C5C8396FFB18232AA4304EC56586AEE537C45064C6FB425E44AD). No original DLL, artwork or other third-party assets are distributed. Corresponding port C# source included; GNU GPL v3. Adaptation and packaging reviewed/updated 27 December 2026; original file left unchanged.
-
-Release assembly compiled for 0.53.0 without debug path records; SHA-256 9565BD5AE5A7CD6A11965513EF19181AEB707EA5972B569E5CB462CFFD4FAD81. 11/11 CPU fixture checks passed with the exact distributable assembly loaded under official Meitou 0.53.0 and same source logic: storage, item attributes, serial snapshots and save payload. No full campaign or graphics test. The optional construction research patch was tested separately but is not shipped with this core package. The earlier 0.25 edition remains separate. This is a beta release; the exact version is pinned in the manifest.
-
-
-Publication packaging on 27 December 2026: fresh FCS header authored by KaizOrenji, unique filename UniformScrubber-Meitou.mod, own description, no original editor merge metadata or Workshop ID. The 1 data records compare equal after write/read; dependency/reference lists retained unchanged. Original-reference SHA-256 1EC94B61D03ABA6A77D5718A374F081AE221569CC716F11BFE045EC5757D100F; new FCS SHA-256 406C5FEC58CCCA690DAB0E7D2A25DF421CD1E3125B74E4E0E343605D50850148. Actual named package re-tested successfully against official Meitou 0.53.0. Original source/data/license credits kept; no old Workshop metadata copied.
-
-Publication header updated to add the complete Workshop description, no native records or references changed. Updated FCS SHA-256: 406C5FEC58CCCA690DAB0E7D2A25DF421CD1E3125B74E4E0E343605D50850148.
+Original: [RE_Kenshi] Uniform Scrubber by Neobald the Third (SpaceWesus).
+https://steamcommunity.com/sharedfiles/filedetails/?id=3740148922
+https://github.com/SpaceWesus/Kenshi-Uniform-Scrubber (GPL-3.0).
+Original GPL native data SHA-256 1EC94B61D03ABA6A77D5718A374F081AE221569CC716F11BFE045EC5757D100F. Licensed storage record preserved byte-equivalent at FcsRecord serialization level.
+KaizOrenji: independent Meitou implementation with AI assistance, modified December 27–28, 2026. One separately authored additive default-start research delta is now integrated, not the original RE_Kenshi DLL. No third-party artwork redistributed. Full corresponding source and original GPL license supplied.
+Mod version 0.1.1, exactly Meitou 0.27.0. FCS SHA-256 3D16AE98FFDF477E684C6FD39E11EE981FC57E50FA3284FD01856BCEFE828F02 ; unchanged verified plugin SHA-256 4D1BE1638612D64EC32BF260A8D0B1E9CF30D3839B8C576005D3EB563B29ECEC.
+12/12 CPU checks against actual local official runtime and vanilla data. Prior live test (0.1.0 core only): loaded with no errors, construction locked; 0.1.1 fresh gameplay test still pending.
