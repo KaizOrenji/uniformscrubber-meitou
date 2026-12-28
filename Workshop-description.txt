@@ -5,6 +5,8 @@ MeitouClient adaptation of Uniform Scrubber by Neobald the Third (SpaceWesus), a
 
 Place faction armour in the dedicated scrubber chest to remove its uniform flag without changing colour, quality, quantity, level or stolen status. Use Shift+F12 to place the chest; the original optional research patch is separate.
 
-Requires MeitouClient 0.53.0 only, not RE_Kenshi. Enable one edition at a time. 11 CPU checks passed with official 0.53.0, including loader and save payload; full campaign and graphics testing remain pending. Unofficial AI-assisted beta port. Source and GPL v3 licence included.
+Requires MeitouClient 0.27.0 only, not RE_Kenshi. Enable one edition at a time. 11 CPU checks passed with official 0.27.0, including loader and save payload; full campaign and graphics testing remain pending. Unofficial AI-assisted beta port. Source and GPL v3 licence included.
 
 Source code: [url=https://github.com/KaizOrenji/uniformscrubber-meitou]GitHub[/url]
+
+Local version-specific verification candidate only; not a new Workshop release.

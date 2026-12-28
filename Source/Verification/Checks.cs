@@ -42,7 +42,7 @@ static class Checks
         Console.WriteLine($"Runtime loader: {typeof(ModHost).Assembly.Location}; version {runtimeVersion}");
         var host = ModHost.Load(new ModHostOptions(infos, db, new PopulationData { Db = db, Sites = [], Factions = [] }, () => null,
             GameVersion: new CodeModVersion(runtimeVersion.Major, runtimeVersion.Minor, runtimeVersion.Build)));
-        Check(host.Mods.Count == 1 && host.Notices.Count == 0, "Official Meitou 0.53.0 loader loads UniformScrubber");
+        Check(host.Mods.Count == 1 && host.Notices.Count == 0, "Official Meitou 0.27.0 loader loads UniformScrubber");
 
         Uniform();
         var patch = FcsReader.ReadFile(Path.Combine(root, "Options", "UniformScrubber - Construction Meitou", "UniformScrubber - Construction Meitou.mod"));
@@ -72,7 +72,7 @@ static class Checks
         var other = new Machine { Site = "other", Data = new MachineData { Id = "ordinary-chest", Name = "Uniform Scrubber Storage" }, Storage = grid };
         Check(ScrubberSystem.Scrub(other) == 0 && armour.Uniform == "must-stay", "An ordinary chest with the same display name is not affected");
         using var world = new World(new WorldSettings { PublishSnapshots = false }, new FlatGround());
-        typeof(MachineRegistry).GetMethod("Add", BindingFlags.Instance | BindingFlags.NonPublic)!.Invoke(world.Machines, [machine]);
+        typeof(MachineRegistry).GetMethod("Add", BindingFlags.Instance | BindingFlags.NonPublic | BindingFlags.Public)!.Invoke(world.Machines, [machine]);
         long version = world.Machines.Version;
         new ScrubberSystem().SlowWorld(world);
         Check(armour.Uniform == "" && world.Machines.Version == version + 1, "Serial world phase updates the machine snapshot version");
